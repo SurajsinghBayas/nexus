@@ -1,0 +1,5 @@
+/* Additional custom styles */
+.char {
+  display: inline-block;
+  transform-origin: 50% 100%;
+}
